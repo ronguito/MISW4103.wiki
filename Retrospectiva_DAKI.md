@@ -19,7 +19,7 @@ Cosas que están funcionando bien y que el equipo desea seguir haciendo.
 ## ➕ **Add (Agregar)**  
 Cosas que el equipo no está haciendo actualmente pero que serían beneficiosas incluir.
 
-- `[Escribe aquí lo que se quiere agregar]`
+- `Distribución de tareas`
 - `[Ejemplo: "Automatización de las pruebas unitarias en cada PR."]`
 
 ---
