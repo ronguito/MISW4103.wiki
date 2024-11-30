@@ -13,6 +13,7 @@ Cosas que están funcionando bien y que el equipo desea seguir haciendo.
 
 - `Las reuniones de seguimiento`
 - `Las reuniones de inicio de sprint`
+- `Comunicación continua y realizar reuniones cortas aunque no asistan todos los miembros del equipo`
 
 ---
 
@@ -20,23 +21,24 @@ Cosas que están funcionando bien y que el equipo desea seguir haciendo.
 Cosas que el equipo no está haciendo actualmente pero que serían beneficiosas incluir.
 
 - `Distribución de tareas`
-- `[Ejemplo: "Automatización de las pruebas unitarias en cada PR."]`
+- `Mejorar en la división y asignación de tareas al iniciar la semana.`
+- `Revisar el proyecto y las actividades de la semana de forma completa`
 
 ---
 
 ## 🔄 **Improve (Mejorar)**  
 Prácticas o áreas que necesitan ajustes para ser más efectivas.
 
-- `[Escribe aquí lo que se necesita mejorar]`
-- `[Ejemplo: "Mejorar la comunicación entre el equipo de diseño y desarrollo."]`
+- ` Mejorar la rapidez para revisar el material de la semana.`
+- `Planificar las actividades semanales`
 
 ---
 
 ## ❌ **Drop (Dejar)**  
 Prácticas o elementos que ya no aportan valor y que el equipo debería dejar de hacer.
 
-- `[Escribe aquí lo que se debe eliminar]`
-- `[Ejemplo: "Revisar cambios manualmente sin usar herramientas de revisión de código."]`
+- `Evitar las Reuniones muy largas y hacerlas más efectivas`
+- `Dejar de posponer tareas y trabajos importantes hasta último momento`
 
 ---
 
@@ -45,10 +47,10 @@ Lista de acciones concretas derivadas de la retrospectiva.
 
 | Acción               | Responsable           | Fecha límite   | Estado    |
 |----------------------|-----------------------|----------------|-----------|
-| `[Especificar acción]` | `[Responsable]`      | `[Fecha límite]` | `[Pendiente/Completada]` |
-| `[Especificar acción]` | `[Responsable]`      | `[Fecha límite]` | `[Pendiente/Completada]` |
+| `Establecer un proceso de revisión individual de cada una de la actividades individuales y de grupo. Con el objetivo de llegar a la primera reunión de la semana con las actividades claras para poderlas dividir. Esta actividad es responsabilidad de cada integrante del equipo.` | `El equipo`      | `30/11/2024` | `Completada` |
+| `Definición un protocolo de la reuniones. El protocolo o dinámica de la reuniones será. Primero revisamos las actividades generales, por cada integrante partiendo de la división de tareas que se hace en la primera reunión. Establecer plazo de entregas individuales, de acuerdo a la responsabilidades y avance de cada uno. Comentar inconvenientes o bloqueantes, para así buscar el apoyo del equipo. Adicionalmente, si hay la necesidad de una ayuda o aclaración, se quedan las persona involucradas en la reunión.` | `El equipo`      | `01/12/2024` | `Pendiente` |
 
 ---
 
 ### 💬 Notas Adicionales:
-- `[Coloca cualquier comentario adicional aquí.]`
+- `Ninguna`
