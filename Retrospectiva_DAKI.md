@@ -1,19 +1,18 @@
 # Retrospectiva DAKI
 
-## 📅 Fecha: `[Colocar Fecha]`
-## 📌 Equipo: `[Nombre del equipo/proyecto]`
+## 📅 Fecha: `30 de noviembre de 2024`
+## 📌 Equipo: `Pruebas automatizadas para GHOST`
 
 ### 🗂️ Contexto:
-Describa brevemente el objetivo de esta retrospectiva.  
-*Ejemplo:* _"Esta retrospectiva tiene como objetivo evaluar el desempeño del equipo durante el sprint actual, identificando acciones que debemos dejar de hacer, agregar, mantener y mejorar."_
+Esta retrospectiva tiene como objetivo evaluar el desempeño del equipo durante el desarrollo del proyecto, identificando acciones que debemos dejar de hacer, agregar, mantener y mejorar.
 
 ---
 
 ## 🟢 **Keep (Mantener)**  
 Cosas que están funcionando bien y que el equipo desea seguir haciendo.
 
-- `[Escribe aquí lo que se quiere mantener]`
-- `[Ejemplo: "Seguimiento diario efectivo en las reuniones stand-up."]`
+- `Las reuniones de seguimiento`
+- `Las reuniones de inicio de sprint`
 
 ---
 
